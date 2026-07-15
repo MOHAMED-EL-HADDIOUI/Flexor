@@ -1,7 +1,6 @@
 """Cognitive Asset Manager — Manage AI skills, knowledge assets, agent capabilities."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Feature Discovery Engine — Generate new feature ideas and optimization hypotheses."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

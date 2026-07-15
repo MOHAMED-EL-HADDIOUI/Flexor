@@ -1,6 +1,5 @@
 """Population Simulator — Analyze groups, organizations, learning trends."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

@@ -1,6 +1,5 @@
 """Recommendation Explainer — Generate explanations for recommendations."""
 from dataclasses import dataclass, field
-from typing import Any
 
 
 @dataclass

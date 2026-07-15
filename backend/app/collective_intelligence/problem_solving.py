@@ -1,7 +1,6 @@
 """Problem Solving Network — Route global challenges, business problems, scientific problems."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

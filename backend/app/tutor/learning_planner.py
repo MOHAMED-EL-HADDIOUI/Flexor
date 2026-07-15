@@ -1,7 +1,6 @@
 """Learning Planner — Generate daily plans, weekly roadmaps, long-term objectives."""
 from dataclasses import dataclass, field
-from datetime import datetime, timezone, timedelta
-from typing import Any
+from datetime import datetime, timezone
 
 
 @dataclass

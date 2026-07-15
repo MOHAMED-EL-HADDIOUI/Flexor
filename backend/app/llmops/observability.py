@@ -1,7 +1,6 @@
 """AI Observability — Requests, latency, throughput, provider health, failures."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

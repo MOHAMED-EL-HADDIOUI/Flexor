@@ -1,7 +1,6 @@
 """Multi-Factor Authentication — TOTP, SMS, email verification."""
 from dataclasses import dataclass
 import secrets
-import hashlib
 
 
 @dataclass

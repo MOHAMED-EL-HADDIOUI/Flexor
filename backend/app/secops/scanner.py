@@ -1,7 +1,5 @@
 """SecOps — Vulnerability, security scanning, SBOM, compliance, secret detection."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class SecOpsScanner:

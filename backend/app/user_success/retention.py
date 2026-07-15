@@ -1,7 +1,5 @@
 """Retention Tracker — Track user retention and engagement."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone, timedelta
-from typing import Any
 
 
 class RetentionTracker:

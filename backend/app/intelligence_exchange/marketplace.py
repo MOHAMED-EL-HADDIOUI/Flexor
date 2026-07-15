@@ -1,7 +1,6 @@
 """Intelligence Marketplace V2 — AI services trading, agent subscriptions, capability licensing."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

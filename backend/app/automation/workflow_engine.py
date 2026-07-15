@@ -1,7 +1,6 @@
 """Workflow Engine — Recurring workflows, scheduled AI jobs, automation."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

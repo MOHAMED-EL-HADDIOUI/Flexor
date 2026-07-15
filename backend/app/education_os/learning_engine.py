@@ -1,7 +1,5 @@
 """Universal Learning Engine — Personalized education, skill development, lifelong learning."""
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

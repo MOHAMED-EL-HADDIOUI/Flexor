@@ -1,7 +1,6 @@
 """Workflow Designer — Visual workflow editor, nodes, branches, loops, templates."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

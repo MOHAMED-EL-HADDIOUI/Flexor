@@ -1,7 +1,6 @@
 """Knowledge Exchange — Knowledge contribution, expertise mapping, reputation."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

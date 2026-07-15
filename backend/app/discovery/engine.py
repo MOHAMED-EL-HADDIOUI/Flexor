@@ -1,7 +1,6 @@
 """Discovery Engine — Generate scientific hypotheses, design experiments, analyze discoveries."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

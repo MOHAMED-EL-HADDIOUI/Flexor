@@ -1,7 +1,5 @@
 """Compliance Pack Manager — HIPAA, GDPR, PCI-DSS, ISO 27001, SOC 2, FERPA, SOX."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 COMPLIANCE_PACKS = {

@@ -6,7 +6,7 @@ from app.models.challenge import ChallengeAttempt
 from app.models.cognitive_profile import CognitiveProfile, CognitiveDimensionScore, SkillDecay, LearningPath, Prediction
 from app.models.telemetry import TelemetryEvent, ActivitySession, ProductivitySignal
 from app.models.user_memory import UserMemory
-from app.models.conversation import Conversation, ConversationMessage
+from app.models.conversation import Conversation
 from app.models.notification import Notification
 from app.models.gamification import UserAchievement, LeaderboardEntry
 from app.models.stats import UserStats

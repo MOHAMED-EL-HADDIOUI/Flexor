@@ -1,7 +1,6 @@
 """Provider Health Monitoring — Track provider status and performance."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

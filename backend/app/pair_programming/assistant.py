@@ -1,7 +1,5 @@
 """Pair Programming Assistant — Real-time assistance, context-aware suggestions, debugging."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class PairProgrammingAssistant:

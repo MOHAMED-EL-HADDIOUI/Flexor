@@ -1,7 +1,6 @@
 from datetime import datetime, timezone, timedelta
 
 from sqlalchemy import select, func
-from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import async_session
 from app.models.user import User

@@ -1,7 +1,6 @@
 """Data Ingestion Platform — Scheduled imports, incremental sync, CDC, multiple formats."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 SUPPORTED_FORMATS = ["csv", "excel", "json", "parquet", "xml"]

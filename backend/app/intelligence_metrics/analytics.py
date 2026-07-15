@@ -1,7 +1,6 @@
 """Intelligence Analytics — Provide trends, predictions, optimization insights."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

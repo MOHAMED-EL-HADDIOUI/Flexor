@@ -1,7 +1,6 @@
 """Session Manager — Session lifecycle and device tracking."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone, timedelta
-from typing import Any
 import secrets
 
 

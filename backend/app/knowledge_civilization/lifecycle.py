@@ -1,7 +1,6 @@
 """Knowledge Life Cycle — Manage creation, validation, evolution, retirement."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

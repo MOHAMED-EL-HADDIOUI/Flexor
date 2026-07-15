@@ -1,7 +1,6 @@
 """Alignment Monitor — Track AI behavior consistency and objective drift."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

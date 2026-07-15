@@ -1,9 +1,7 @@
 """Preference Learner — Learn and adapt to user preferences."""
-from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
-from app.models.cognitive_profile import CognitiveDimensionScore
 
 
 class PreferenceLearner:
@@ -48,7 +46,7 @@ class PreferenceLearner:
                 scores_by_diff[d] = []
             scores_by_diff[d].append(s)
 
-        best_diff = max(scores_by_diff.items(), key=lambda x: sum(x[1]) / len(x[1]) if x[1] else 0, key=lambda x: 0)[0] if scores_by_diff else "medium"
+        best_diff = max(scores_by_diff.items(), key=lambda x: sum(x[1]) / len(x[1]) if x[1] else 0)[0] if scores_by_diff else "medium"
 
         return {
             "preferred_difficulty": pref_difficulty,

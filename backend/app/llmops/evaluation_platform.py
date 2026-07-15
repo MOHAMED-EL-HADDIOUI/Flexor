@@ -1,7 +1,6 @@
 """Evaluation Platform — Benchmarks, automated evals, human review, pairwise comparison."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

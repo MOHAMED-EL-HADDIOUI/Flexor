@@ -1,7 +1,6 @@
 """Scheduler Service — Scheduled tasks, reminders, digests."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

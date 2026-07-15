@@ -1,6 +1,5 @@
 """SCIM Provider — User provisioning and synchronization."""
 from dataclasses import dataclass
-from typing import Any
 from datetime import datetime, timezone
 
 

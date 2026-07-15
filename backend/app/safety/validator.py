@@ -1,7 +1,6 @@
 """Safety Validator — AI output validation and safety checks."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 import re
 
 

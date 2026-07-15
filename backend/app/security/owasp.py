@@ -1,5 +1,5 @@
 """OWASP Protection — Security headers and input validation."""
-from fastapi import Request, Response
+from fastapi import Request
 from starlette.middleware.base import BaseHTTPMiddleware
 import re
 

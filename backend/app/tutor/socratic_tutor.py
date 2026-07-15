@@ -1,6 +1,5 @@
 """Socratic Tutor — Ask adaptive questions, detect misconceptions, guide reasoning."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

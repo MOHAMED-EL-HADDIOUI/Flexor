@@ -1,6 +1,5 @@
 """Collective Intelligence Analyzer — Analyze collaboration patterns, knowledge flow, innovation."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

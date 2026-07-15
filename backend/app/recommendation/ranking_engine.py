@@ -1,6 +1,5 @@
 """Ranking Engine — Multi-objective optimization for recommendations."""
 from dataclasses import dataclass, field
-from typing import Any
 
 
 @dataclass

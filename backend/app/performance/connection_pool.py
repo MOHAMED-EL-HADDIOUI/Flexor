@@ -1,6 +1,5 @@
 """Database Connection Pool — Optimized connection management."""
 from dataclasses import dataclass
-from typing import Any
 
 
 @dataclass

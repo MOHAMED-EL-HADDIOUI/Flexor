@@ -1,6 +1,5 @@
 """Python SDK — Auto-generated Flexor Python client."""
 import httpx
-from typing import Any
 
 
 class FlexorClient:

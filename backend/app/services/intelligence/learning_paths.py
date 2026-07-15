@@ -1,12 +1,11 @@
 """Learning Path Engine - Generate personalized learning programs."""
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 
-from app.models.user import User
-from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus, ChallengeCategory
+from app.models.challenge import ChallengeAttempt, AttemptStatus
 from app.models.cognitive_profile import (
-    CognitiveProfile, CognitiveDimensionScore, CognitiveDimension,
+    CognitiveDimensionScore, CognitiveDimension,
     LearningPath,
 )
 from app.services.intelligence.cognitive_profile import get_or_create_profile

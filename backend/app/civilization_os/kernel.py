@@ -1,7 +1,6 @@
 """Civilization OS Kernel — Ultimate coordination layer for platform intelligence."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

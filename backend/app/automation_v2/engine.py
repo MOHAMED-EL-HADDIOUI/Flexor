@@ -1,7 +1,6 @@
 """Automation Engine — Scheduled, webhook, email, API, event-driven automation."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

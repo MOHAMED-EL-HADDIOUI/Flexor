@@ -2,12 +2,10 @@
 import math
 from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 
-from app.models.user import User
-from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus, ChallengeCategory
 from app.models.cognitive_profile import (
-    CognitiveProfile, CognitiveDimensionScore, CognitiveDimension,
+    CognitiveDimensionScore, CognitiveDimension,
     SkillDecay,
 )
 from app.services.intelligence.cognitive_profile import get_or_create_profile

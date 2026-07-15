@@ -1,7 +1,6 @@
 """Pipeline Designer — Visual pipeline builder, transformations, joins, scheduling."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

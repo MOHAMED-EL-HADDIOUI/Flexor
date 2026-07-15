@@ -1,7 +1,6 @@
 """Intelligence Router — Route knowledge, agent, and expertise requests."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

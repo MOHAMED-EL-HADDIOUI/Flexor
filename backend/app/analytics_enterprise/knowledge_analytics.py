@@ -1,7 +1,5 @@
 """Knowledge Analytics — Graph insights, orphans, duplicates, expertise, freshness."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class KnowledgeAnalytics:

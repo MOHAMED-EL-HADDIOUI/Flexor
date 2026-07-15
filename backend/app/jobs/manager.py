@@ -1,7 +1,6 @@
 """Job Manager — Long-running jobs, background execution, progress updates."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

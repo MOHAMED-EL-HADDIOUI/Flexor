@@ -2,7 +2,6 @@
 import hashlib
 import secrets
 import base64
-from typing import Any
 
 
 class EncryptionService:

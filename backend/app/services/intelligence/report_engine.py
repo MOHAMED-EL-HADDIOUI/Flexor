@@ -1,12 +1,9 @@
 """Report Engine - Generate personalized weekly and monthly reports."""
 from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 
-from app.models.user import User
-from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus, ChallengeCategory
-from app.models.cognitive_profile import CognitiveDimensionScore
-from app.services.intelligence.cognitive_profile import get_or_create_profile
+from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
 from app.services.intelligence.fitness_model import calculate_fitness_score
 from app.services.intelligence.skill_decay import detect_skill_decay
 from app.services.intelligence.prediction_engine import get_all_predictions

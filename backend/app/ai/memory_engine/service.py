@@ -3,7 +3,6 @@ from datetime import datetime, timezone
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
 
-from app.models.cognitive_profile import CognitiveDimensionScore
 from app.models.challenge import Challenge, ChallengeAttempt
 
 

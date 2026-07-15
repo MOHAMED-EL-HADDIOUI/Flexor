@@ -1,7 +1,6 @@
 """Idea Evolution Engine — Manage ideas, prototypes, experiments, inventions."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

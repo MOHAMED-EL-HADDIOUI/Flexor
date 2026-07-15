@@ -1,7 +1,6 @@
 """Research Agent — Analyzes experiments, finds patterns, generates insights."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

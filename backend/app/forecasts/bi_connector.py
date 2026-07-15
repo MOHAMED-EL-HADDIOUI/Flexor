@@ -1,7 +1,6 @@
 """BI Connector — Power BI, Tableau, Looker, Metabase integration."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

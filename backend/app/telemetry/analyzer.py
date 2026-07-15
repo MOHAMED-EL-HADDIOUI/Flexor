@@ -1,7 +1,7 @@
 """Telemetry Analyzer — Derive productivity signals from events."""
 from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 from app.models.telemetry import TelemetryEvent, ActivitySession, ProductivitySignal
 
 

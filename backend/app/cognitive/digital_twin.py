@@ -1,7 +1,6 @@
 """Cognitive Digital Twin — Personalized cognitive model for every user."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

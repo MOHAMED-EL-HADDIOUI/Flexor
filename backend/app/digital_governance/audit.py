@@ -1,7 +1,6 @@
 """Decision Audit System — Track decisions, reasoning, outcomes."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

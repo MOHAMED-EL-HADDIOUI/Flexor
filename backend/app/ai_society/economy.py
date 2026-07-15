@@ -1,7 +1,6 @@
 """Agent Economy Engine — Track agent contributions, reputation, value creation."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

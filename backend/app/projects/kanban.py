@@ -1,6 +1,5 @@
 """Kanban Board — Visual task management."""
 from dataclasses import dataclass, field
-from typing import Any
 
 
 @dataclass

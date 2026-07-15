@@ -1,7 +1,6 @@
 """SMART Goal Manager — Specific, Measurable, Achievable, Relevant, Time-bound goals."""
 from dataclasses import dataclass, field
-from datetime import datetime, timezone, timedelta
-from typing import Any
+from datetime import datetime, timezone
 
 
 @dataclass

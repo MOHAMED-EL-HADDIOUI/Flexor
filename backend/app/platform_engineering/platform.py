@@ -1,7 +1,6 @@
 """Platform Engineering — IDP, service catalog, golden paths, self-service infrastructure."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

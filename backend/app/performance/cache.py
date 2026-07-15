@@ -1,9 +1,9 @@
 """Cache Manager — Redis caching with TTL and invalidation."""
 import json
 import hashlib
-from typing import Any, Callable
+from typing import Any
 from functools import wraps
-from app.core.cache import get_redis, cache_get, cache_set, cache_delete
+from app.core.cache import cache_get, cache_set, cache_delete
 
 
 class CacheManager:

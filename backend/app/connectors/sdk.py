@@ -1,7 +1,6 @@
 """Connector SDK — Build connectors for CRM, ERP, HR, cloud storage, messaging, databases."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

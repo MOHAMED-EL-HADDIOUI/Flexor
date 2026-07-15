@@ -1,7 +1,6 @@
 """Intelligence Service Registry — Register AI capabilities, agents, workflows, models."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

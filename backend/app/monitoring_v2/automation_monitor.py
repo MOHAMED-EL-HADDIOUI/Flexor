@@ -1,7 +1,6 @@
 """Automation Monitor V2 — Track execution success, failures, AI costs, resource usage."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

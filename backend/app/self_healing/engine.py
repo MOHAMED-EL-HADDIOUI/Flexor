@@ -1,7 +1,5 @@
 """Self-Healing Engine — Failure prediction, recovery, auto-repair, rollback."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class SelfHealingEngine:

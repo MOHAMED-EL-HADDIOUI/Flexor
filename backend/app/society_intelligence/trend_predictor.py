@@ -1,7 +1,5 @@
 """Trend Prediction Engine — Predict emerging skills, technology trends, market evolution."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

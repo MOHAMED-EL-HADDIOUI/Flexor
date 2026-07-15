@@ -1,7 +1,5 @@
 """Virtual Department Manager — Create and manage AI departments."""
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

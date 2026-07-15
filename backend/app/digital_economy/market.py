@@ -1,7 +1,6 @@
 """Intelligence Market V3 — Autonomous services, agent businesses, intelligence exchange."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

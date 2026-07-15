@@ -1,7 +1,6 @@
 """Knowledge Evolution Engine V2 — Automatically update, resolve conflicts, validate information."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

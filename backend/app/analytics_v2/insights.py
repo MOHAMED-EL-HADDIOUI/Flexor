@@ -1,6 +1,4 @@
 """Insight Engine — Generate actionable insights from analytics data."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class InsightEngine:

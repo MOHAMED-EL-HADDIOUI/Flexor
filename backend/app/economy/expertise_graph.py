@@ -1,6 +1,5 @@
 """Expertise Graph — Track skills, experts, communities."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

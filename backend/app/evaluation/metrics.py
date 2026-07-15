@@ -1,6 +1,5 @@
 """Evaluation Metrics — Accuracy, hallucination, faithfulness, relevance."""
 from dataclasses import dataclass
-from typing import Any
 
 
 @dataclass

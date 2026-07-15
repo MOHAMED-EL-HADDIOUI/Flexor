@@ -1,7 +1,6 @@
 """Key Rotation — Automatic key rotation for security."""
 from dataclasses import dataclass
 from datetime import datetime, timezone, timedelta
-from typing import Any
 import secrets
 
 

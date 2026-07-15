@@ -1,7 +1,6 @@
 """Executive AI Advisor — Analyze strategy, risks, opportunities, market signals."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

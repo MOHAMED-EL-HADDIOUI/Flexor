@@ -1,7 +1,6 @@
 """Global Trust Network — Track agents, organizations, knowledge, decisions."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,4 @@
 """Vertical Agent Registry — Industry-specific AI agents."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
 
 
 VERTICAL_AGENTS = {

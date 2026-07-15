@@ -1,7 +1,6 @@
 """Capability Registry — Register AI agents, skills, models, workflows."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

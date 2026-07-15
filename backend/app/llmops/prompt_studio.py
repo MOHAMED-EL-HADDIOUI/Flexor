@@ -1,7 +1,6 @@
 """Prompt Studio — Editor, templates, versioning, variables, promotion, testing."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

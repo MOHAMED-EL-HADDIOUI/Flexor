@@ -1,7 +1,6 @@
 """Feedback Collector — Collect user feedback and satisfaction."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

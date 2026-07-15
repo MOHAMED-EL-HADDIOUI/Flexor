@@ -1,7 +1,6 @@
 """System Optimizer — Monitor performance, cost, latency and optimize automatically."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Workflow Executor — Execute workflows with retries, delays, approvals."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

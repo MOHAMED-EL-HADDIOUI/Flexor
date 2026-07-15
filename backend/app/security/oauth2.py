@@ -1,6 +1,5 @@
 """OAuth2 Provider — OAuth2/OIDC integration."""
 from dataclasses import dataclass
-from typing import Any
 
 
 @dataclass

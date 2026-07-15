@@ -1,7 +1,5 @@
 """Workforce Manager — Manage human workers, AI agents, hybrid teams."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

@@ -1,7 +1,5 @@
 """Batch Endpoints — Async batch processing for bulk operations."""
 from fastapi import APIRouter
-from dataclasses import dataclass
-from typing import Any
 
 router = APIRouter()
 

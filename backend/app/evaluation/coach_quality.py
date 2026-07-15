@@ -1,7 +1,6 @@
 """Coach Evaluator — Evaluate AI coaching quality."""
-from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 from app.models.conversation import Conversation, ConversationMessage
 from app.models.challenge import ChallengeAttempt, AttemptStatus
 

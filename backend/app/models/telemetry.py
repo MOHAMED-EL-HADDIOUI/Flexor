@@ -1,7 +1,7 @@
 """Telemetry Models — Collect productivity signals from multiple sources."""
 import uuid
 from datetime import datetime, timezone
-from sqlalchemy import String, Float, DateTime, Text, Integer, JSON, ForeignKey, Boolean
+from sqlalchemy import String, Float, DateTime, Integer, JSON, ForeignKey
 from sqlalchemy.orm import Mapped, mapped_column
 from app.core.database import Base
 

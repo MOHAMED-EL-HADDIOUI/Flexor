@@ -6,7 +6,7 @@ from sqlalchemy import select
 from app.models.user import User
 from app.models.challenge import ChallengeAttempt
 from app.models.cognitive_profile import CognitiveProfile, CognitiveDimensionScore
-from app.models.telemetry import TelemetryEvent, ActivitySession, ProductivitySignal
+from app.models.telemetry import TelemetryEvent, ActivitySession
 
 
 class DataExporter:

@@ -1,7 +1,6 @@
 """Reporting Center — Generate productivity, project, AI usage, team reports."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

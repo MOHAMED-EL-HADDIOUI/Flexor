@@ -1,7 +1,5 @@
 """Code Generation Engine — Multi-language generation, CRUD, APIs, migrations."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 SUPPORTED_LANGUAGES = ["python", "typescript", "javascript", "go", "rust", "java", "sql"]

@@ -1,8 +1,7 @@
 """Event Platform — Event bus, subscriptions, webhooks, retry, dead-letter queue."""
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Any, Callable
-import asyncio
 
 
 @dataclass

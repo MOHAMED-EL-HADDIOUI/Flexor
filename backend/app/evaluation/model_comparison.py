@@ -1,8 +1,6 @@
 """Model Comparison — Compare AI providers systematically."""
 import time
-import json
 from sqlalchemy.ext.asyncio import AsyncSession
-from app.ai.llm import get_llm_provider
 
 
 class ModelComparison:

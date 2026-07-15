@@ -1,6 +1,5 @@
 """Team Intelligence Engine — Analyze team knowledge, collaboration patterns, productivity."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Agent Network Manager — Agent discovery, capability registry, reputation scoring."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

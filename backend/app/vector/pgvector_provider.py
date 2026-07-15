@@ -1,5 +1,4 @@
 """PGVector Provider — PostgreSQL pgvector integration."""
-import numpy as np
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 

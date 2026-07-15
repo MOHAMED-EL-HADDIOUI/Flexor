@@ -1,7 +1,6 @@
 """Threat Intelligence Agent — Detect attacks, anomalies, vulnerabilities."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

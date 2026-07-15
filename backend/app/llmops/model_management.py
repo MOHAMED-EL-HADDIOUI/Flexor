@@ -1,7 +1,6 @@
 """Model Management — Registry, routing, capabilities, deployment, rollback."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

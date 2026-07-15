@@ -1,7 +1,6 @@
 """Intelligence Federation — Independent intelligence nodes, federated learning, distributed knowledge."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

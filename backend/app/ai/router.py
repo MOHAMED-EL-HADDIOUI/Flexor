@@ -1,8 +1,6 @@
 """AI Provider Router — Route requests to appropriate provider with fallback."""
-import time
 import logging
 from app.ai.providers.base import BaseProvider, ChatMessage, ChatResponse
-from app.core.config import get_settings
 
 logger = logging.getLogger(__name__)
 

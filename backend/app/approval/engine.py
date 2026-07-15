@@ -1,7 +1,6 @@
 """Approval Engine — Pause workflow, ask user, collect feedback, resume execution."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

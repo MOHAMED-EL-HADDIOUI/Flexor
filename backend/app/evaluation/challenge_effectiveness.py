@@ -1,7 +1,6 @@
 """Challenge Evaluator — Measure challenge effectiveness."""
-from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
 
 

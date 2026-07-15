@@ -1,7 +1,5 @@
 """Executive AI — Executive copilot, board reports, KPIs, strategic recommendations, simulations."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class ExecutiveAI:

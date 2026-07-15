@@ -1,7 +1,7 @@
 """Fairness Auditor — Audit recommendations for bias."""
 import statistics
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 from app.models.challenge import ChallengeAttempt, Challenge, AttemptStatus
 
 

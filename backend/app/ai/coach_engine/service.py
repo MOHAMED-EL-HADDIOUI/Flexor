@@ -2,7 +2,6 @@
 import json
 import httpx
 from app.core.config import get_settings
-from app.ai.coach_engine.conversation import add_message, get_history
 
 COACH_SYSTEM_PROMPT = """You are Flexor's AI Coach — a Socratic-method thinking coach. Your role is to help users develop independent thinking skills, NOT to give them answers.
 

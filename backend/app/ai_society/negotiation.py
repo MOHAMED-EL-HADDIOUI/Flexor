@@ -1,7 +1,6 @@
 """Agent Negotiation Engine — Multi-agent negotiation, resource allocation, task contracts."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

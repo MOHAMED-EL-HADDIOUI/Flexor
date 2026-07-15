@@ -1,6 +1,4 @@
 """Secrets Manager — Secure secrets storage and retrieval."""
-from dataclasses import dataclass
-from typing import Any
 import hashlib
 import os
 

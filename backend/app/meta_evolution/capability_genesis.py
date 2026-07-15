@@ -1,7 +1,6 @@
 """Capability Genesis Engine — Create new AI capabilities, services, modules."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -2,7 +2,6 @@
 import json
 import csv
 import io
-from datetime import datetime, timezone
 from app.analytics.events import AnalyticsEvent
 
 

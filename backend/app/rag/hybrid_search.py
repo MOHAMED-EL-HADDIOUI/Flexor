@@ -1,6 +1,5 @@
 """Hybrid Search Engine — Combine vector and keyword search."""
 from dataclasses import dataclass, field
-from typing import Any
 
 
 @dataclass

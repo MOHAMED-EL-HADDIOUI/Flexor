@@ -1,7 +1,6 @@
 """Marketplace V3 — Plugins, connectors, agents, workflow packs, verified publishers."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

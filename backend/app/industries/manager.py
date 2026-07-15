@@ -1,7 +1,6 @@
 """Industry Manager — Industry-specific deployment, configuration, templates."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 INDUSTRY_PROFILES = {

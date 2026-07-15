@@ -1,7 +1,6 @@
 """Continuity Manager — Preserve knowledge, agent identities, civilization state, recover intelligence."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 import json
 
 

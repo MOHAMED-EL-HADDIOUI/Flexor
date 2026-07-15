@@ -1,7 +1,4 @@
 """Pipeline Generator — CI/CD generation, IaC, security scanning, release automation."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
 
 
 SUPPORTED_PLATFORMS = ["github_actions", "gitlab_ci", "azure_devops", "jenkins"]

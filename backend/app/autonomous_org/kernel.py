@@ -1,7 +1,6 @@
 """Organization AI Kernel — Coordinate AI departments, manage organizational intelligence."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """AI Research Scientist — Generate hypotheses, review experiments, design studies."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

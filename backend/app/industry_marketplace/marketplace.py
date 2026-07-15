@@ -1,7 +1,5 @@
 """Industry Marketplace — Starter kits, certified templates, specialized agents, vertical workflows."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 INDUSTRY_SOLUTIONS = {

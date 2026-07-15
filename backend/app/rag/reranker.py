@@ -1,6 +1,4 @@
 """Reranker — Cross-encoder reranking for search results."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class Reranker:

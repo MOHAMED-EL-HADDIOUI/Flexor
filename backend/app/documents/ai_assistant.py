@@ -1,6 +1,4 @@
 """AI Document Assistant — AI writing assistant, summarization, search."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class AIDocumentAssistant:

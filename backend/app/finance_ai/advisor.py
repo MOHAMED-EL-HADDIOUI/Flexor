@@ -1,7 +1,6 @@
 """Financial Intelligence Agent — Analyze budgets, investments, financial risks."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

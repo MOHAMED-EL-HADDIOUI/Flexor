@@ -1,6 +1,5 @@
 """GraphQL Gateway — GraphQL endpoint for flexible queries."""
 from fastapi import APIRouter
-from typing import Any
 
 router = APIRouter()
 

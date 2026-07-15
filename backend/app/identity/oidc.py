@@ -1,7 +1,5 @@
 """OpenID Connect Provider — OIDC integration."""
 from dataclasses import dataclass
-from typing import Any
-import hashlib
 
 
 @dataclass

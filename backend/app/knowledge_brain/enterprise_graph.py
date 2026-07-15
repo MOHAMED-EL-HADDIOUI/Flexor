@@ -1,7 +1,5 @@
 """Enterprise Knowledge Graph — Company-wide semantic search, knowledge linking, organizational memory."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class EnterpriseKnowledgeGraph:

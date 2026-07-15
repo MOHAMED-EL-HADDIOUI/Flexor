@@ -1,7 +1,5 @@
 """Business OS — Department coordination, objectives, org memory, cross-functional workflows."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 DEPARTMENTS = {
     "engineering": {"headcount": 45, "budget": 2500000, "objectives": ["ship_v2.5", "reduce_incidents", "improve_coverage"]},

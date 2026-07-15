@@ -1,7 +1,5 @@
 """Civilization Score Engine — Measure intelligence growth, innovation, collaboration, economic value."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

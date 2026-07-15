@@ -8,7 +8,6 @@ from app.core.database import get_db
 from app.core.deps import get_current_user
 from app.models.user import User
 from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
-from app.models.stats import UserStats
 from app.schemas.dashboard import DashboardOverview, RadarData, TrendsResponse, TrendPoint, HeatmapResponse, HeatmapDay
 
 router = APIRouter()

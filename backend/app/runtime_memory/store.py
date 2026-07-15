@@ -1,7 +1,6 @@
 """Runtime Memory — Shared memory, temporary context, decision log, reasoning trace."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,5 @@
 """Daily Dashboard — Today summary, AI recommendations, goals, progress, cognitive score."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class DailyDashboard:

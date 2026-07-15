@@ -1,7 +1,6 @@
 """Intelligence Integrity Engine — Protect knowledge, model, decision integrity."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

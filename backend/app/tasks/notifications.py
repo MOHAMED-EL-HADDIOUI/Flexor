@@ -1,13 +1,11 @@
 from datetime import datetime, timezone, timedelta
 
-from sqlalchemy import select, and_, func
-from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy import select, func
 
 from app.core.database import async_session
 from app.models.user import User
 from app.models.challenge import ChallengeAttempt, AttemptStatus
 from app.models.notification import Notification, NotificationType
-from app.models.stats import UserStats
 
 
 async def create_daily_reminder(user_id: str):

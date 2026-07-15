@@ -1,8 +1,7 @@
 """Scoring Diagnostics — Validate and explain scoring algorithms."""
 import statistics
-from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select
 from app.models.challenge import ChallengeAttempt, AttemptStatus
 from app.models.cognitive_profile import CognitiveDimensionScore
 

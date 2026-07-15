@@ -1,7 +1,6 @@
 """Quality Agent — Monitors AI outputs, detects regressions, suggests improvements."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

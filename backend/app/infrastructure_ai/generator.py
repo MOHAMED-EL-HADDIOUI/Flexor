@@ -1,7 +1,5 @@
 """Infrastructure AI — AI-generated IaC, drift detection, validation, rollback."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 IAC_FORMATS = {

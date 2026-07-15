@@ -1,6 +1,5 @@
 """AI Constitution — Define agent rights, limitations, human authority."""
 from dataclasses import dataclass, field
-from typing import Any
 
 
 @dataclass

@@ -1,6 +1,4 @@
 """Semantic Search — AI-powered knowledge search."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class SemanticSearch:

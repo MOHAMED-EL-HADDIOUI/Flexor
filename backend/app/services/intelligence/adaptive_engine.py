@@ -1,14 +1,12 @@
 """Adaptive Challenge Engine - Dynamically selects challenges based on user profile."""
 import random
-import math
 from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func, and_
+from sqlalchemy import select
 
-from app.models.user import User
-from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus, ChallengeCategory, Difficulty
+from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
 from app.models.cognitive_profile import (
-    CognitiveProfile, CognitiveDimensionScore, CognitiveDimension,
+    CognitiveDimensionScore,
 )
 from app.services.intelligence.cognitive_profile import get_or_create_profile
 

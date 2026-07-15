@@ -1,7 +1,6 @@
 """Intelligence Index — Measure collective intelligence, innovation rate, knowledge growth."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

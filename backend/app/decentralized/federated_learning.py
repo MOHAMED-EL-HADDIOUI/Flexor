@@ -1,7 +1,6 @@
 """Federated Learning Engine — Privacy-preserving training, model collaboration, knowledge sharing."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

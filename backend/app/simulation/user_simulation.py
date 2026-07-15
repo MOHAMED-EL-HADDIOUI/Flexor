@@ -1,6 +1,5 @@
 """User Simulation Engine — Simulate learning paths and behavior changes."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Reputation Evolution Engine — Update trust scores, reliability, contribution history."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Objective Engine — Define long-term objectives, prioritize collective goals, measure progress."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

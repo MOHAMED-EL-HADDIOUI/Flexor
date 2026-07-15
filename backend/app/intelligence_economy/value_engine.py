@@ -1,7 +1,6 @@
 """Intelligence Value Engine — Measure AI contribution value, knowledge impact, innovation value."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Habit Tracker — Track habits, streaks, reminders."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone, timedelta
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Sensor Intelligence — Process IoT signals, environmental data, device telemetry."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

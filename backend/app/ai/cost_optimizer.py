@@ -1,7 +1,6 @@
 """Cost Optimizer — AI cost tracking and optimization."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

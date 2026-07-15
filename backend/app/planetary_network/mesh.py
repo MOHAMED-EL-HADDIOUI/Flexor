@@ -1,7 +1,6 @@
 """Global Intelligence Mesh — Connect cognitive nodes, discover intelligence, route problems."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

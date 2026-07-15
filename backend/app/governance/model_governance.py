@@ -1,7 +1,6 @@
 """Model Governance — Track model approvals, risks, evaluations."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -5,7 +5,7 @@ from sqlalchemy import select, func
 
 from app.models.user import User
 from app.models.challenge import ChallengeAttempt, AttemptStatus
-from app.models.cognitive_profile import CognitiveDimensionScore, Prediction
+from app.models.cognitive_profile import CognitiveDimensionScore
 from app.ai.cognitive_profile.service import get_or_create_profile
 
 

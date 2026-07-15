@@ -1,7 +1,7 @@
 """Contextual Bandit — Exploration vs exploitation for recommendations."""
 import random
 import math
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 
 

@@ -1,7 +1,5 @@
 """Architecture Optimizer — Analyze code quality, bottlenecks, improvements."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

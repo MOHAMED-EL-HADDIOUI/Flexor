@@ -1,7 +1,6 @@
 """Collaborative Workspace — Shared workspaces, comments, mentions, shared AI."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,8 +1,6 @@
 """SAML 2.0 Provider — Enterprise SSO integration."""
 from dataclasses import dataclass
-from typing import Any
 import hashlib
-import base64
 
 
 @dataclass

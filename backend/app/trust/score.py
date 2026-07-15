@@ -1,7 +1,5 @@
 """Trust Score Engine — Calculate agent reliability, prediction accuracy, safety history."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

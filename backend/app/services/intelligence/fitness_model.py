@@ -1,13 +1,9 @@
 """Cognitive Fitness Model - Weighted scoring with multiple factors."""
-import math
 from datetime import datetime, timezone, timedelta
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func
 
-from app.models.user import User
-from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus, Difficulty
-from app.models.cognitive_profile import CognitiveProfile
-from app.services.intelligence.cognitive_profile import get_or_create_profile
+from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
 
 
 # Weight factors for cognitive fitness score

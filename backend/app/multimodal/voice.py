@@ -1,6 +1,5 @@
 """Voice Analyzer — Voice cognitive signals analysis."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

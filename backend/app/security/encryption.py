@@ -1,7 +1,6 @@
 """Encryption Service — Data encryption and decryption."""
 import hashlib
 import secrets
-from typing import Any
 
 
 class EncryptionService:

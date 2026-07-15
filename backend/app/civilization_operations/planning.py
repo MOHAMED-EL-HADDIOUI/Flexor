@@ -1,7 +1,6 @@
 """Autonomous Planning Engine — Generate strategic plans, operational decisions."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

@@ -1,7 +1,6 @@
 """Data Catalog — Data lineage, ownership, classifications."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

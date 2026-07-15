@@ -1,7 +1,6 @@
 """Hybrid Search — Combine vector search with keyword search."""
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
-import json
 
 
 class HybridSearch:

@@ -1,6 +1,4 @@
 """Expertise Locator — Find experts and knowledge across the organization."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class ExpertiseLocator:

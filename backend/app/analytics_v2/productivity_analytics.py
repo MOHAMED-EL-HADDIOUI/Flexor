@@ -1,7 +1,5 @@
 """Productivity Analytics — Comprehensive productivity metrics."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 class ProductivityAnalytics:

@@ -1,5 +1,4 @@
 """Prometheus Metrics — Request count, latency, AI calls."""
-import time
 from collections import defaultdict
 from threading import Lock
 

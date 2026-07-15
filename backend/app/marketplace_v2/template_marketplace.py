@@ -1,7 +1,6 @@
 """Template Marketplace — Workflow templates, agent templates, sharing, versioning."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

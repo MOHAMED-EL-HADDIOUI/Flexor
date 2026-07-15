@@ -1,7 +1,6 @@
 """Civilization Backup Engine — Distributed backups, state snapshots, recovery simulation."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 import hashlib
 import json
 

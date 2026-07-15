@@ -1,6 +1,5 @@
 """WebSocket Events — Real-time intelligence updates."""
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
-import asyncio
 import json
 
 router = APIRouter()

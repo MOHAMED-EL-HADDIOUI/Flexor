@@ -1,6 +1,4 @@
 """Citation Generator — Generate citations for search results."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class CitationGenerator:

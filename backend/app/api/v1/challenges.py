@@ -8,7 +8,7 @@ from app.core.database import get_db
 from app.core.deps import get_current_user
 from app.core.events import event_bus, EventType
 from app.models.user import User
-from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus, ChallengeCategory, Difficulty
+from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
 from app.schemas.challenge import ChallengeResponse, ChallengeDetail, AttemptResponse, AttemptSubmit
 from app.ai.evaluation_engine import evaluate_answer_ai
 from app.services.scoring import update_user_scores

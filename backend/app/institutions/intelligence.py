@@ -1,7 +1,6 @@
 """Institutional Intelligence — Manage institutional memory, goals, agents."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

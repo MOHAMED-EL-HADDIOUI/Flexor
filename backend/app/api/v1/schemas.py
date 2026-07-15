@@ -1,6 +1,6 @@
 """Centralized API Schemas — All Pydantic models for API requests/responses."""
 from pydantic import BaseModel, EmailStr, Field
-from typing import Any, Optional
+from typing import Any
 from datetime import datetime
 
 

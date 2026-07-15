@@ -1,6 +1,5 @@
 """Cognitive Routing Engine — Optimize intelligence discovery, latency, relevance, trust."""
-from dataclasses import dataclass, field
-from typing import Any
+from dataclasses import dataclass
 
 
 @dataclass

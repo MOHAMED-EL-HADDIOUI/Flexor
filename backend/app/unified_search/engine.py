@@ -1,6 +1,4 @@
 """Unified Search — Search across notes, documents, tasks, meetings, projects, knowledge."""
-from dataclasses import dataclass
-from typing import Any
 
 
 class UnifiedSearch:

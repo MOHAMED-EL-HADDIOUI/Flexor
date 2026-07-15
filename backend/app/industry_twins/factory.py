@@ -1,7 +1,5 @@
 """Industry Twin Factory — Sector-specific digital twins."""
-from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 INDUSTRY_TWINS = {

@@ -1,7 +1,4 @@
 """Customer Success — Health scoring, churn prediction, renewal, support intelligence, journey analytics."""
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Any
 
 
 class CustomerSuccessPlatform:

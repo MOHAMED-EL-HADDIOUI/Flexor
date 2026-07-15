@@ -1,7 +1,6 @@
 """AI Threat Defense — Detect malicious agents, misinformation, system attacks."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass

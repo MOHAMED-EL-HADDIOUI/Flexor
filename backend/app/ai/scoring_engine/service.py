@@ -4,7 +4,6 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func
 
 from app.models.challenge import Challenge, ChallengeAttempt, AttemptStatus
-from app.ai.cognitive_profile.service import get_or_create_profile
 
 
 WEIGHTS = {

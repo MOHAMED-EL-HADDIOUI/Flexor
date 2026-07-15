@@ -1,5 +1,4 @@
 """AI-powered Evaluation Engine with provider abstraction and fallback."""
-import json
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.ai.evaluation_engine.provider import get_provider, LocalProvider

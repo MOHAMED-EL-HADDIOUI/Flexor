@@ -1,5 +1,4 @@
 """Prompt Loader — Load and render prompt templates from markdown files."""
-import os
 from pathlib import Path
 
 PROMPTS_DIR = Path(__file__).parent

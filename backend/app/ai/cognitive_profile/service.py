@@ -4,7 +4,6 @@ from datetime import datetime, timezone
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
 
-from app.models.user import User
 from app.models.challenge import Challenge, ChallengeAttempt, ChallengeCategory
 from app.models.cognitive_profile import (
     CognitiveProfile, CognitiveDimensionScore, CognitiveDimension, TrendDirection

@@ -1,7 +1,6 @@
 """Governance Intelligence — Analyze governance outcomes, risks, improvements."""
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any
 
 
 @dataclass
