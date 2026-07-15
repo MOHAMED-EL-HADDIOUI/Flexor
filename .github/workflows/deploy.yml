@@ -39,9 +39,9 @@ jobs:
         run: |
           pip install pyyaml
           python -c "
-          import yaml, glob, sys
+          import yaml, glob
           for f in glob.glob('deployment/kubernetes/*.yaml'):
-              with open(f) as fh: yaml.safe_load(fh)
+              with open(f) as fh: list(yaml.safe_load_all(fh))
               print(f'  OK: {f}')
           print('All manifests valid.')
           "
