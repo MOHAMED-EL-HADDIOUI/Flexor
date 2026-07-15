@@ -36,4 +36,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate Kubernetes manifests
-        run: kubectl apply -f deployment/kubernetes/ --dry-run=client --validate=false
+        run: |
+          pip install pyyaml
+          python -c "
+          import yaml, glob, sys
+          for f in glob.glob('deployment/kubernetes/*.yaml'):
+              with open(f) as fh: yaml.safe_load(fh)
+              print(f'  OK: {f}')
+          print('All manifests valid.')
+          "

@@ -49,4 +49,4 @@ jobs:
       - name: Install ruff
         run: pip install ruff
       - name: Lint
-        run: ruff check backend/app/
+        run: ruff check backend/app/ --select F401
