@@ -1,0 +1,32 @@
+{
+  "dashboard": {
+    "title": "Flexor Production Dashboard",
+    "panels": [
+      {
+        "title": "API Request Rate",
+        "type": "graph",
+        "targets": [{"expr": "rate(http_requests_total[5m])"}]
+      },
+      {
+        "title": "API Latency",
+        "type": "graph",
+        "targets": [{"expr": "histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m]))"}]
+      },
+      {
+        "title": "AI Provider Latency",
+        "type": "graph",
+        "targets": [{"expr": "rate(ai_provider_latency_seconds[5m])"}]
+      },
+      {
+        "title": "Cache Hit Rate",
+        "type": "graph",
+        "targets": [{"expr": "rate(cache_hits_total[5m]) / rate(cache_requests_total[5m])"}]
+      },
+      {
+        "title": "Active Users",
+        "type": "stat",
+        "targets": [{"expr": "count(active_users)"}]
+      }
+    ]
+  }
+}
