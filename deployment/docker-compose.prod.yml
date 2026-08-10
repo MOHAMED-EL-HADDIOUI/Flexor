@@ -9,6 +9,12 @@ services:
       POSTGRES_DB: flexor
     ports:
       - "5432:5432"
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+      - /var/run/postgresql:size=16m,mode=1777
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -22,6 +28,11 @@ services:
     image: redis:7-alpine
     ports:
       - "6379:6379"
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
     volumes:
       - redis_data:/data
     healthcheck:
@@ -96,8 +107,14 @@ services:
     image: prom/prometheus:latest
     ports:
       - "9090:9090"
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
     volumes:
-      - ./deployment/monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./deployment/monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
     restart: unless-stopped
 
   grafana:
@@ -106,16 +123,32 @@ services:
       - "3001:3000"
     environment:
       GF_SECURITY_ADMIN_PASSWORD: admin
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    volumes:
+      - grafana_data:/var/lib/grafana
     restart: unless-stopped
 
   loki:
     image: grafana/loki:latest
     ports:
       - "3100:3100"
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
     volumes:
-      - ./deployment/monitoring/loki/loki.yml:/etc/loki/local-config.yaml
+      - ./deployment/monitoring/loki/loki.yml:/etc/loki/local-config.yaml:ro
+      - loki_data:/loki
     restart: unless-stopped
 
 volumes:
   postgres_data:
   redis_data:
+  prometheus_data:
+  grafana_data:
+  loki_data:
