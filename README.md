@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="frontend/public/logo.svg" alt="Flexor Logo" width="96" height="96" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🧠-Flexor_3.0-blue?style=for-the-badge&labelColor=111827&color=3b82f6" alt="Flexor Logo" />
+</p>
+
 # Flexor 3.0 — Enterprise AI Operating System
 
 ![Version](https://img.shields.io/badge/version-3.0.0-blue)
@@ -7,6 +15,15 @@
 ![Tests](https://img.shields.io/badge/tests-33%2F34-brightgreen)
 
 > **A gym for your brain** — Train and measure independent thinking via short "mental reps", counterbalancing AI over-reliance in knowledge workers.
+
+---
+
+## Links
+
+| | |
+|---|---|
+| **GitHub** | [github.com/MOHAMED-EL-HADDIOUI/Flexor](https://github.com/MOHAMED-EL-HADDIOUI/Flexor.git) |
+| **LinkedIn** | [Mohamed El Haddioui](https://www.linkedin.com/in/mohamed-el-haddioui-ba8ba8170/) |
 
 ---
 
@@ -53,7 +70,7 @@ Flexor started as a cognitive fitness platform and evolved into a complete **Ent
 
 ```bash
 # Clone
-git clone https://github.com/yourusername/Flexor.git
+git clone https://github.com/MOHAMED-EL-HADDIOUI/Flexor.git
 cd Flexor
 
 # Backend
