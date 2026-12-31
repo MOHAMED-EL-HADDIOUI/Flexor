@@ -34,10 +34,11 @@ logs/
 *.sqlite
 *.sqlite3
 
-# Secrets
+# Secrets — ignore all local variants while retaining safe templates.
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
+!.env.*.example
 *.pem
 *.key
 
